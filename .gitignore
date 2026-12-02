@@ -1,3 +1,10 @@
 env_actuariat/
 DATA.*
 
+# Python virtual environment
+env_actuariat/*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/*
+
+*.csv

@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/rayounouna/Desktop/Projet01/env_actuariat
+set -gx VIRTUAL_ENV '/home/rayounouna/Desktop/EPT-Vie  Tarification & Provisionnement TD/env_actuariat'
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH
